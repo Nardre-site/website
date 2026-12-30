@@ -5,6 +5,7 @@ In this write-up, we'll cover how to build a binary writer using [miasm](https:/
 
 # Protection
 The protection I added is called Control Flow Flattening. It works by flattening a program's control flow graph.
+
 ![[Pasted image 20261121191248.png]]
 
 # Tool
