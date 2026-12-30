@@ -1,5 +1,6 @@
 # Introduction
 In this write-up, we'll cover how to build a binary writer using [miasm](https://github.com/cea-sec/miasm). The idea behind this tool is to parse a PE32+ executable and inject a protection layer into it.
+
 ![[Pasted image 20261121191710.png]]
 
 # Protection
@@ -61,7 +62,7 @@ Here is the zoomed-out control flow graph, it's completely flattened.
 
 # Miasm
 In this section, we'll cover a few Miasm features that can be used to build a binary writer.
-By the end of the tutorial, you'll have a solid foundation for writing your own binary writer. You can find my flattener on GitHub: [Nardre/flattenProtect](https://github.com/Nardre/flattenProtect)
+By the end of the tutorial, you'll have a solid foundation for writing your own binary writer. You can find my flattener on GitHub: [Nardre/Binary-Flattener](https://github.com/Nardre/Binary-Flattener)
 
 ## VM
 
@@ -381,10 +382,12 @@ open("out.exe", "wb").write(bytes(cont.executable))
 
 ---
 # Conclusion
-I also wrote a challenge using this tool for the French national computer science contest, Prologin 2027. You can try it out on [concours.prologin.org](https://concours.prologin.org/news/2026/12/05/edition-2027-capture-flags/) or on my GitHub.
+I also wrote a challenge using this tool for the French national computer science contest, Prologin 2027. You can try it out on [concours.prologin.org](https://concours.prologin.org/news/2026/12/05/edition-2027-capture-flags/) or on my [GitHub](https://github.com/Nardre/Binary-Flattener).
 ```
 0835debdc243890df44c01c2b1fa8c46ed29bcf4b37d8670b9e28d1ad76fa55a  chall.exe
 ```
+![[Binary Flattener-1798643977529.webp|477]]
+![[Binary Flattener-1798644022488.webp|477]]
 
 ---
 # Source
